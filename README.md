@@ -4,7 +4,7 @@
 
 ## 简体中文
 
-Hanziify 将 Spotify 桌面版中的繁体中文转换为简体中文。支持正在播放栏、歌单、艺人和专辑页面、音乐库、搜索结果，以及 Spotify 已提供的歌词。你也可以在歌单中用简体中文搜索歌名或艺人名。
+Hanziify 将 Spotify 桌面版中的繁体中文转换为简体中文。你也可以在歌单中用简体中文搜索歌名或艺人名。
 
 ### 在 Windows 上安装
 
@@ -38,7 +38,7 @@ npm run build
 
 ## English
 
-Hanziify converts Traditional Chinese to Simplified Chinese in Spotify Desktop. It covers Now Playing, playlists, artist and album pages, Your Library, search, and lyrics Spotify already shows. You can also search a playlist by typing a Simplified Chinese song title or artist name.
+Hanziify converts Traditional Chinese to Simplified Chinese in Spotify Desktop. You can also search a playlist by typing a Simplified Chinese song title or artist name.
 
 ### Install on Windows
 

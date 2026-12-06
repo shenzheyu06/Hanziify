@@ -8,9 +8,11 @@ import { startSearchConversion } from "./search.ts";
 import { startSearchPreviewConversion } from "./search-preview.ts";
 import { startLibraryConversion } from "./library.ts";
 import { startPlaylistSearch } from "./playlist-search.ts";
+import { startQueueConversion } from "./queue.ts";
 
 startNowPlayingConversion(document);
 startNowPlayingSidebarConversion(document);
+startQueueConversion(document);
 startLyricsConversion(document);
 startAlbumConversion(document);
 startArtistConversion(document);

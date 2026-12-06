@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.1
+
+### 简体中文
+
+- 修复播放队列中的繁体中文显示。队列里的歌名和艺人名现在会转换为简体中文。
+
+### English
+
+- Fixed missing Simplified Chinese conversion for track titles and artist names in the Queue.
+
 ## 1.0.0
 
 ### 简体中文
